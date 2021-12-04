@@ -7,3 +7,4 @@
 6. Asp.Net Mvc 原理
 7. Java环境变量
 8. 分布式事务TCC
+8. RabbitMQ安装
