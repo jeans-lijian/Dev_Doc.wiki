@@ -1,2 +1,2 @@
-- 邮箱：lijiansoftware@163.com
+- 邮箱：lijian-it@qq.com
 - Q Q：185416672
